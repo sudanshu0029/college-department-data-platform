@@ -1,0 +1,14 @@
+{
+  "venvPath": "/Users/sahilkhan/Desktop/college-department-data-platform/backend",
+  "venv": ".venv",
+  "reportOptionalMemberAccess": false,
+  "reportMissingImports": "none",
+  "extraPaths": [
+    ".",
+    "backend",
+    "etl",
+    "/Users/sahilkhan/Desktop/college-department-data-platform",
+    "/Users/sahilkhan/Desktop/college-department-data-platform/backend",
+    "/Users/sahilkhan/Desktop/college-department-data-platform/etl"
+  ]
+}
